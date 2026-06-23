@@ -1,0 +1,98 @@
+export const products = [
+  {
+    id: 1,
+    name: "Midnight Chocolate Drip",
+    category: "Birthday",
+    price: 42,
+    oldPrice: 52,
+    rating: 4.9,
+    reviews: 214,
+    badge: "Bestseller",
+    image:
+      "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=700&auto=format&fit=crop",
+  },
+  {
+    id: 2,
+    name: "Rose Pistachio Tier",
+    category: "Wedding",
+    price: 128,
+    oldPrice: null,
+    rating: 5.0,
+    reviews: 87,
+    badge: "Premium",
+    image:
+      "https://images.unsplash.com/photo-1535141192574-5d4897c12636?q=80&w=700&auto=format&fit=crop",
+  },
+  {
+    id: 3,
+    name: "Salted Caramel Stack",
+    category: "Cupcakes",
+    price: 24,
+    oldPrice: 29,
+    rating: 4.8,
+    reviews: 162,
+    badge: "New",
+    image:
+      "https://images.unsplash.com/photo-1599785209707-a456fc1337bb?q=80&w=700&auto=format&fit=crop",
+  },
+  {
+    id: 4,
+    name: "Berry Bloom Cheesecake",
+    category: "Custom",
+    price: 56,
+    oldPrice: null,
+    rating: 4.9,
+    reviews: 96,
+    badge: null,
+    image:
+      "https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=700&auto=format&fit=crop",
+  },
+  {
+    id: 5,
+    name: "Golden Honey Layer",
+    category: "Birthday",
+    price: 38,
+    oldPrice: 45,
+    rating: 4.7,
+    reviews: 131,
+    badge: "Bestseller",
+    image:
+      "https://images.unsplash.com/photo-1567171466295-4afa63d45416?q=80&w=700&auto=format&fit=crop",
+  },
+  {
+    id: 6,
+    name: "Vanilla Bean Dream",
+    category: "Vegan",
+    price: 34,
+    oldPrice: null,
+    rating: 4.8,
+    reviews: 73,
+    badge: "Vegan",
+    image:
+      "https://images.unsplash.com/photo-1486427944299-d1955d23e34d?q=80&w=700&auto=format&fit=crop",
+  },
+  {
+    id: 7,
+    name: "Lemon Lavender Tart",
+    category: "Pastries",
+    price: 18,
+    oldPrice: 22,
+    rating: 4.6,
+    reviews: 58,
+    badge: "New",
+    image:
+      "https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=700&auto=format&fit=crop",
+  },
+  {
+    id: 8,
+    name: "Black Forest Royale",
+    category: "Birthday",
+    price: 46,
+    oldPrice: null,
+    rating: 4.9,
+    reviews: 188,
+    badge: "Premium",
+    image:
+      "https://images.unsplash.com/photo-1574085733277-851d9d856a3a?q=80&w=700&auto=format&fit=crop",
+  },
+];
